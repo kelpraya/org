@@ -30,7 +30,7 @@ const anggota = [
     jabatan:"Babinsa",
 },
 {
-    foto:"images/imam-wahyudi.jpeg",
+    foto:"images/imam-wahyudi.jpg",
     nama:"Imam Wahyudi",
     jabatan:"Seba Polri",
 }    
