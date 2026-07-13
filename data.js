@@ -28,6 +28,12 @@ const anggota = [
     foto:"images/ruhadi.jpg",
     nama:"Ruhadi",
     jabatan:"Babinsa",
-}
+},
+{
+    foto:"images/imam-wahyudi.jpeg",
+    nama:"Imam Wahyudi",
+    jabatan:"Seba Polri",
+}    
+
 
 ];
